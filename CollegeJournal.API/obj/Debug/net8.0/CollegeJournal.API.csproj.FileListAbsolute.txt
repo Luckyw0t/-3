@@ -1,0 +1,6 @@
+C:\Users\romag\Desktop\CollegeJournal\CollegeJournal.API\CollegeJournal.API\CollegeJournal.API\obj\Debug\net8.0\CollegeJournal.API.csproj.AssemblyReference.cache
+C:\Users\romag\Desktop\CollegeJournal\CollegeJournal.API\CollegeJournal.API\CollegeJournal.API\obj\Debug\net8.0\CollegeJournal.API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\romag\Desktop\CollegeJournal\CollegeJournal.API\CollegeJournal.API\CollegeJournal.API\obj\Debug\net8.0\CollegeJournal.API.AssemblyInfoInputs.cache
+C:\Users\romag\Desktop\CollegeJournal\CollegeJournal.API\CollegeJournal.API\CollegeJournal.API\obj\Debug\net8.0\CollegeJournal.API.AssemblyInfo.cs
+C:\Users\romag\Desktop\CollegeJournal\CollegeJournal.API\CollegeJournal.API\CollegeJournal.API\obj\Debug\net8.0\CollegeJournal.API.csproj.CoreCompileInputs.cache
+C:\Users\romag\Desktop\CollegeJournal\CollegeJournal.API\CollegeJournal.API\CollegeJournal.API\obj\Debug\net8.0\CollegeJournal.API.MvcApplicationPartsAssemblyInfo.cache

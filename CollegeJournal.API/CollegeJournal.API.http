@@ -1,0 +1,11 @@
+@CollegeJournal.API_HostAddress = http://localhost:5249
+
+GET {{CollegeJournal.API_HostAddress}}/todos/
+Accept: application/json
+
+###
+
+GET {{CollegeJournal.API_HostAddress}}/todos/1
+Accept: application/json
+
+###

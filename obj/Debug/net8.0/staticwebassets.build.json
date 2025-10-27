@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "aMte0fSxfKp0t+Yoo4nwSHRYn9F/G11ULp2uNYFiUIE=",
+  "Source": "CollegeJournal.API",
+  "BasePath": "_content/CollegeJournal.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
